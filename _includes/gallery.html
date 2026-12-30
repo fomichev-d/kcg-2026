@@ -28,7 +28,11 @@
 		perView: 2,
 		focusAt: 'center',
 		gap: 10,
-		peek: 200
+		breakpoints: {
+			910: {
+				perView: 1
+			}
+		}
 	});
 	glide.mount();
 	lightGallery(document.getElementById('lightgallery'), {

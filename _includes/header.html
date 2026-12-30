@@ -1,10 +1,28 @@
 <header class="site-header">
-
-  <div class="wrapper">
-    {%- assign default_paths = site.pages | map: "path" -%}
-    {%- assign page_paths = site.minima.nav_pages | default: default_paths -%}
-    {%- assign page_titles = site.pages | map: 'title' | compact %}
-	<img src="{{ '/assets/images/logo-mini.svg' | relative_url }}">
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-  </div>
+	<div class="wrapper">
+		{%- assign default_paths = site.pages | map: "path" -%}
+		{%- assign page_paths = site.minima.nav_pages | default: default_paths -%}
+		{%- assign page_titles = site.pages | map: 'title' | compact %}
+		<img src="{{ '/assets/images/logo-mini.svg' | relative_url }}">
+		<a class="site-title" rel="author" href="{{ '/' | relative_url }}">
+			<span>{{ site.title | escape }}</span>
+		</a>
+	</div>
+	<script>
+		function fit() {
+			textFit(document.querySelectorAll('.site-title span'), {
+				multiLine: false,
+				minFontSize: 10,
+				maxFontSize: 30,
+				widthOnly: true
+			});
+		}
+		window.addEventListener('resize', () => {
+			document.querySelectorAll('.site-title .textFitted').forEach(el => {
+				el.replaceWith(...el.childNodes);
+			});
+			fit();
+		});
+		fit();
+	</script>
 </header>

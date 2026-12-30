@@ -30,9 +30,11 @@ h1 {
 	font-weight: bold;
 }
 .site-title, .site-title:visited {
+	white-space: nowrap;
 	font-family: "Lusitana Bold";
 	font-weight: bold;
 	color: white;
+    padding-right: 0;
 }
 .site-header {
 	background-color: #aa0000;
@@ -46,12 +48,27 @@ h1 {
 	align-items: center;
 }
 .site-header img {
+	flex: 0 0 auto;
+	width: 3rem;
 	height: 3rem;
 }
 .site-header a {
-	margin-left: 1.5rem;
+	flex: 1 1 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
+	min-width: 0;
+	margin: 0 1.5rem;
 }
-.site-header a:hover {
+.site-header span {
+	display: flex;
+	align-items: center;
+	white-space: nowrap;
+	width: 100%;
+	overflow: hidden;
+}
+.site-header span:hover {
 	text-decoration: underline white;
 }
 .site-footer {

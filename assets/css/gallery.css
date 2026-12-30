@@ -4,10 +4,16 @@
 .glide__slide {
 	display: flex;
 	justify-content: center;
+	flex: 0 0 auto;
+}
+.glide__slide a {
+	flex: 0 0 auto;
+	display: block;
 }
 .glide__slide img {
 	display: block;
 	width: auto;
+	max-width: 100%;
 	height: 20rem;
 }
 .glide__arrow {
