@@ -1,0 +1,9 @@
+---
+layout: abstract
+name: Maksim Karev
+affiliation: Guangdong Technion — Israel Institute of Technology
+schedule: Wednesday, November 18 — 09:00
+title: Integrable properties of the Kontsevich integral of the unknot
+---
+We study the Kontsevich integral of the unknot through the universal $\mathfrak{gl}(\infty)$ weight system.
+The remaining formal power series in $\mathbb{Q}[[p_1,p_2,\ldots]]$ exhibits remarkable integrable properties and can be interpreted as a KP $\tau$-function.

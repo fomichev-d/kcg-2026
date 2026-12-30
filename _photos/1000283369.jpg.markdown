@@ -1,0 +1,8 @@
+---
+image: assets/photos/1000283369.jpg
+thumbnail: assets/thumbnails/1000283369.jpg
+width: 4000
+height: 3000
+thumb_width: 683
+thumb_height: 512
+---

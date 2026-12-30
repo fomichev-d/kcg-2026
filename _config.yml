@@ -1,0 +1,28 @@
+title: Knots and Combinatorics in Guangdong 2026
+authors:
+    - name: Maksim Karev
+      email: maksim.karev@gtiit.edu.cn
+    - name: Guillaume Tahar
+      email: guillaume.tahar@gtiit.edu.cn
+description: Nov 18–19, Shantou, Guangdong, China
+footer_description: |
+    GTIIT South Campus, Shantou, Guangdong, China.
+
+    Guangdong Technion — Israel Institute of Technology.
+baseurl: "/kcg-2026"
+url: "https://fomichev-d.github.io"
+collections:
+    abstracts:
+        output: true
+    photos:
+        output: true
+
+plugins:
+    - jekyll-remote-theme
+#theme: minima
+remote_theme: "jekyll/minima"
+minima:
+    hide_site_feed_link: true
+
+exclude:
+    - scripts

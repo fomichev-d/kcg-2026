@@ -1,0 +1,25 @@
+.compact-header {
+	margin-block: 0;
+}
+.no-bullets {
+	list-style: none;
+	padding: 0;
+}
+.abstract-affiliation {
+	color: #606060;
+}
+.abstract-schedule {
+	color: #aa0000;
+}
+.abstract-title {
+	font-size: 20px;
+	font-weight: bold;
+	margin: 0;
+}
+.abstract-content {
+	width: 100%;
+	background-color: #f0e9d4;
+	box-shadow: inset 3px 0 0 #aa0000;
+	padding: 10px 0;
+	border-radius: 1rem;
+}

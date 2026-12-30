@@ -1,0 +1,14 @@
+---
+layout: abstract
+name: Tamas Kalman
+affiliation: Institute of Science Tokyo
+schedule: Thursday, November 19 — 14:00
+title: The HOMFLY polynomial and lattice polytopes
+---
+A connected plane bipartite graph determines an alternating link and a naturally associated root polytope.
+We explore the relationship between the HOMFLY polynomial of the link and the geometry of this polytope.
+
+In particular, the leading term of the Alexander--Conway polynomial is related to the $h^*$-polynomial of the root polytope, connecting knot invariants with Ehrhart theory.
+We will also discuss links with the Floer homological data.
+
+This is a joint work with Hitoshi Murakami and Lilla Tóthmérész.

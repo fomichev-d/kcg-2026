@@ -1,0 +1,73 @@
+---
+---
+@font-face {
+	font-family: "Lusitana Bold";
+	src: url("{{ '/assets/fonts/Lusitana-Bold.ttf' | relative_url }}") format("truetype");
+	font-weight: bold;
+	font-style: normal;
+}
+body {
+	background-color: #cfc8b3;
+	color: #202020;
+}
+p, ul {
+	margin-bottom: 0;
+}
+table {
+	color: #202020;
+}
+table tr {
+	background-color: #f0e9d4;
+}
+table tr:nth-child(2n) {
+	background-color: transparent;
+}
+table td {
+	border-color: #606060;
+}
+h1 {
+	font-family: "Lusitana Bold";
+	font-weight: bold;
+}
+.site-title, .site-title:visited {
+	font-family: "Lusitana Bold";
+	font-weight: bold;
+	color: white;
+}
+.site-header {
+	background-color: #aa0000;
+	border-top: none;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+.site-header .wrapper {
+	display: flex;
+	align-items: center;
+}
+.site-header img {
+	height: 3rem;
+}
+.site-header a {
+	margin-left: 1.5rem;
+}
+.site-header a:hover {
+	text-decoration: underline white;
+}
+.site-footer {
+	background-color: #f0e9d4;
+}
+.wrapper {
+	max-width: 1200px;
+}
+.logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #f0e9d4;
+	border-radius: 1rem;
+}
+.logo img {
+	width: auto;
+	height: 20rem;
+}

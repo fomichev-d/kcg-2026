@@ -1,0 +1,8 @@
+---
+image: assets/photos/IMG_20261118_112838741.jpg
+thumbnail: assets/thumbnails/IMG_20261118_112838741.jpg
+width: 4096
+height: 3072
+thumb_width: 683
+thumb_height: 512
+---

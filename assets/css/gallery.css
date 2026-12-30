@@ -1,0 +1,22 @@
+.glide--dragging a {
+	pointer-events: none;
+}
+.glide__slide {
+	display: flex;
+	justify-content: center;
+}
+.glide__slide img {
+	display: block;
+	width: auto;
+	height: 20rem;
+}
+.glide__arrow {
+	color: black;
+	border: 2px solid rgba(0, 0, 0, 0.5);
+	background-color: rgba(255, 255, 255, 0.5);
+}
+.glide__arrow:hover {
+	color: black;
+	border: 2px solid rgba(0, 0, 0, 0.5);
+	background-color: white;
+}

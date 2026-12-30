@@ -1,0 +1,17 @@
+<h2 class="compact-header">{{ include.abstract.name | escape }}</h2>
+<ul class="no-bullets">
+	<li class="abstract-affiliation">
+		{{ include.abstract.affiliation | escape }}
+	</li>
+	<li class="abstract-schedule">
+		{{ include.abstract.schedule | escape }}
+	</li>
+	<li class="abstract-title">
+		{{ include.abstract.title | escape }}
+	</li>
+</ul>
+<div class="abstract-content">
+	<ul class="no-bullets">
+		<li>{{ include.abstract.content }}</li>
+	</ul>
+</div>

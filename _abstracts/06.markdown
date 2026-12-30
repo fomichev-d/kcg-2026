@@ -1,0 +1,12 @@
+---
+layout: abstract
+name: Ben-Michael Kohli
+affiliation: University of Geneva
+schedule: Thursday, November 19 — 16:00
+title: A determinant formula for the Links–Gould polynomial of links
+---
+The Alexander polynomial admits a well-known determinant formula in terms of Burau representation.
+In this talk, we present a determinant formula for the Links--Gould polynomial, building on ideas of Kauffman and Saleur.
+
+We discuss the relation with a conjecture of Ishii and explain how the formula leads to an alternating polynomial.
+This is joint work with Matt Harper.

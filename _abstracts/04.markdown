@@ -1,0 +1,12 @@
+---
+layout: abstract
+name: Daniil Fomichev
+affiliation: Saint Petersburg State University
+schedule: Thursday, November 19 — 10:00
+title: The $\mathfrak{sl}(2)$-weight system on graphs
+---
+Weight systems, or 4-invariants, the core objects in the theory of finite type knot invariants, are functions on chord diagrams satisfying 4T-relations.
+The $\mathfrak{sl}(2)$-weight system is one of the simplest weight systems associated with Lie algebrae, yet it is already associated with a number of non-trivial properties and questions.
+S. Lando found that $w_{\mathfrak{sl}(2)}$ only depends on the intersection graph of the chord diagram and posed a question: does $w_{\mathfrak{sl}(2)}$ continue to a graph 4-invariant in a unique way?
+
+This talk will cover the history of the question and the final answer obtained after 18 years.

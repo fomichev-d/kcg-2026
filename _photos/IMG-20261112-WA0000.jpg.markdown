@@ -1,0 +1,8 @@
+---
+image: assets/photos/IMG-20261112-WA0000.jpg
+thumbnail: assets/thumbnails/IMG-20261112-WA0000.jpg
+width: 1530
+height: 2040
+thumb_width: 384
+thumb_height: 512
+---

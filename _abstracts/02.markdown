@@ -1,0 +1,12 @@
+---
+layout: abstract
+name: Arkady Vaintrob
+affiliation: University of Oregon
+schedule: Wednesday, November 18 — 10:45
+title: The cabling power of the HOMFLY knot invariants
+---
+Cabling is a powerful operation on knots and links, and its intersection with quantum invariants leads to a rich collection of structural identities.
+We discuss the cabling properties of the Jones and HOMFLY polynomials, including connections with the Melvin--Morton expansion and piecewise-quadratic formulas.
+
+We will also consider the role of chord diagrams and the Kontsevich integral, as well as the associated $\mathfrak{gl}(N)$ weight systems.
+Further connections involve Vogel's universal Lie algebra framework, Hankel determinants, and periods.

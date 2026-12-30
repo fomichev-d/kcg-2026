@@ -1,0 +1,17 @@
+---
+layout: abstract
+name: Marco Farinati
+affiliation: University of Buenos Aires
+schedule: Wednesday, November 18 — 14:00
+title: "From colorings to state-sums: a universal construction for knot invariants"
+---
+This talk explores how to move from coloring knot diagrams to computing polynomial invariants with a combinatorial and universal perspective.
+First, we will introduce (usually finite) quandles as the natural algebraic objects to label (or color) the arcs of a planar diagram.
+From this, we will review the classic coloring invariant.
+
+To improve this invariant, we will introduce 2-cocycles and Boltzmann weights to build state-sum invariants, generalizing the coloring invariant (if the 2-cocycle is the constant 1, then we get the original coloring invariant).
+
+Searching for non-trivial cocycles and computing quandle cohomology is usually a very difficult task with a massive literature; part of the problem is to find “good” target coefficients for the 2-cocycles.
+In this talk I will present a simple solution: a universal construction for 2-cocycles.
+This is the “best possible” 2-cocycle because any other 2-cocycle with values in any abelian group will factor through it.
+Finally, I will show that this construction is not just a theoretical result; it is highly computationally friendly and generates invariants in the form of Laurent polynomials.

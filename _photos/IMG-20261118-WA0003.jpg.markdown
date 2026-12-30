@@ -1,0 +1,8 @@
+---
+image: assets/photos/IMG-20261118-WA0003.jpg
+thumbnail: assets/thumbnails/IMG-20261118-WA0003.jpg
+width: 1600
+height: 1200
+thumb_width: 683
+thumb_height: 512
+---
